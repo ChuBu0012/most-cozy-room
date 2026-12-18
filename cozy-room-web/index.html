@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cozy Morning Room — Soft Clay 3D Island</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-mood="morning">
+    <div id="canvas-container"></div>
+
+    <div id="loader">
+      <div class="loader-card">
+        <div class="loader-dot"></div>
+        <span>กำลังเนรมิตเกาะ Cozy Room...</span>
+      </div>
+    </div>
+
+    <header class="hud-header">
+      <div class="badge">
+        <span class="badge-icon">🧸</span>
+        <div>
+          <h1>Cozy Morning Island</h1>
+          <p>คลิกโคมไฟ • ตุ๊กตา • จอ iMac • มู่ลี่ • แผงปรับโต๊ะไฟฟ้าได้</p>
+        </div>
+      </div>
+    </header>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+    <nav class="hud-controls" aria-label="Scene Controls">
+      <div class="control-group" role="group" aria-label="Lighting Mood">
+        <button class="btn active" data-mood="morning">☀️ เช้า</button>
+        <button class="btn" data-mood="golden">🌇 เย็น</button>
+        <button class="btn" data-mood="night">🌙 กลางคืน</button>
+      </div>
+      <div class="divider"></div>
+      <div class="control-group" role="group" aria-label="Weather">
+        <button class="btn active" data-weather="clear" title="อากาศแจ่มใส">🌤️</button>
+        <button class="btn" data-weather="rain" title="ฝนตก">🌧️</button>
+        <button class="btn" data-weather="snow" title="หิมะตก">❄️</button>
+      </div>
+      <div class="divider"></div>
+      <div class="desk-control" title="ปรับระดับความสูงโต๊ะไฟฟ้า">
+        <button id="btn-desk-sit" class="btn-mini" title="ระดับนั่ง (74 cm)">🪑</button>
+        <input
+          id="desk-slider"
+          type="range"
+          min="74"
+          max="112"
+          value="74"
+          step="1"
+          aria-label="ความสูงโต๊ะ (ซม.)"
+        />
+        <span id="desk-height-label" class="desk-readout">74 cm</span>
+        <button id="btn-desk-stand" class="btn-mini" title="ระดับยืน (110 cm)">🧍</button>
+      </div>
+      <div class="divider"></div>
+      <button id="btn-blinds" class="btn active" title="เปิด-ปิดมู่ลี่หน้าต่าง">🪟 มู่ลี่</button>
+      <button id="btn-lamps" class="btn" title="เปิด-ปิดโคมไฟทั้งหมด">💡</button>
+      <button id="btn-dof" class="btn active" title="เปิด-ปิด Depth of Field">📷 DOF</button>
+      <button id="btn-replay" class="btn" title="เล่น Intro ใหม่">🎬</button>
+      <button id="btn-reset" class="btn" title="รีเซ็ตมุมกล้อง">🔄</button>
+      <div class="divider"></div>
+      <button id="btn-snapshot" class="btn" title="บันทึกรูปภาพ PNG">📸 รูปภาพ</button>
+      <button id="btn-record" class="btn" title="บันทึกวิดีโอหมุนรอบห้อง 360° (6 วินาที)">🎥 วิดีโอ</button>
+    </nav>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
